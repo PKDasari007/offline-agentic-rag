@@ -1,0 +1,9 @@
+streamlit
+faiss-cpu
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+sentence-transformers
+pypdf
+ollama
